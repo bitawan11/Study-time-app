@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Study time app</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Study time app</h1>
+
+<section class="panel">
+  <h2>タイマー</h2>
+
+  <select id="subjectSelect"></select>
+  <button id="showAddSubject">科目追加</button>
+
+  <div id="addSubjectArea" style="display:none">
+    <input id="newSubject" placeholder="科目名">
+    <input type="color" id="newColor" value="#4fc3f7">
+    <button id="saveSubject">保存</button>
+  </div>
+
+  <div id="timerDisplay">00:00</div>
+
+  <button id="startBtn">開始</button>
+  <button id="pauseBtn">一時停止</button>
+  <button id="stopBtn">終了</button>
+</section>
+
+<section class="row">
+  <section class="panel">
+    <h2>科目別割合</h2>
+    <canvas id="pieChart"></canvas>
+  </section>
+
+  <section class="panel">
+    <h2>学習量推移</h2>
+    <canvas id="barChart"></canvas>
+  </section>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/timer.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

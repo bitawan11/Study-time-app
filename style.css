@@ -1,0 +1,27 @@
+body {
+  background: #0f172a;
+  color: #fff;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.panel {
+  background: #1e293b;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  margin: 4px;
+}
+
+#timerDisplay {
+  font-size: 2rem;
+  margin: 10px 0;
+}
